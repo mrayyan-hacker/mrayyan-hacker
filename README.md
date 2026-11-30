@@ -11,13 +11,13 @@
 <div align="center">
 
   <a href="https://github.com/mrayyan-hacker">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1800&color=7FB5A8&center=true&vCenter=true&random=false&width=700&height=50&lines=Cyber+Security+Student+%40+IUB+%F0%9F%9B%A1%EF%B8%8F;Network+Security+%26+Ethical+Hacking+%E2%9A%A1;Learning+Cyber+Security+Every+Day+%F0%9F%9B%A1%EF%B8%8F;Open+to+Internships+%26+Junior+Roles+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1800&color=60A5FA&center=true&vCenter=true&random=false&width=700&height=50&lines=Cyber+Security+Student+%40+IUB+%F0%9F%9B%A1%EF%B8%8F;Network+Security+%26+Ethical+Hacking+%E2%9A%A1;Learning+Cyber+Security+Every+Day+%F0%9F%9B%A1%EF%B8%8F;Open+to+Internships+%26+Junior+Roles+%F0%9F%92%BB" alt="Typing SVG" />
   </a>
 
   <br/>
 
   <p align="center">
-    <img src="https://img.shields.io/badge/Status-Open_to_Internships_&_Roles-7FB5A8?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" />
+    <img src="https://img.shields.io/badge/Status-Open_to_Internships_&_Roles-2563EB?style=for-the-badge&logo=statuspage&logoColor=white" alt="Status" />
     <a href="mailto:muhammadrayyanqaisar78@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-E8A0A0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="https://x.com/rayyan_qaisar"><img src="https://img.shields.io/badge/X-rayyan_qaisar-A8C8E8?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
     <a href="https://github.com/mrayyan-hacker"><img src="https://img.shields.io/badge/GitHub-mrayyan--hacker-9AA8C2?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
